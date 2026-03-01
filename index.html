@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СтройМастер - Надежная строительная компания</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-building"></i>
+                Строй<span>Мастер</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#calculator">Цены</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-contacts">
+                <a href="tel:+74951234567" class="phone">+7 (495) 123-45-67</a>
+                <button class="btn btn-primary" onclick="document.getElementById('contacts').scrollIntoView()">Обратный звонок</button>
+            </div>
+            <div class="burger" id="burger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-up">Закажите строительство<br>дома вашей мечты</h1>
+            <p class="fade-up delay-1">Строим надежно, быстро и с гарантией качества. От индивидуальных коттеджей до многоэтажных комплексов.</p>
+            <div class="hero-form fade-up delay-2">
+                <h3>Бесплатная консультация</h3>
+                <form id="quick-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <button type="submit" class="btn btn-accent">Начать строительство</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title fade-up">Наши услуги</h2>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card fade-up">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Индивидуальные дома">
+                    </div>
+                    <div class="service-info">
+                        <h3>Строительство индивидуальных домов</h3>
+                        <p>Реализуем проекты любой сложности: скандинавский стиль, хай-тек, классика. Используем газобетон, кирпич, каркасные технологии.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> Скорость возведения</li>
+                            <li><i class="fa-solid fa-check"></i> Экономия бюджета</li>
+                            <li><i class="fa-solid fa-check"></i> Высокое качество</li>
+                        </ul>
+                        <button class="btn btn-outline">Примеры проектов</button>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card fade-up delay-1">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Многоэтажные здания">
+                    </div>
+                    <div class="service-info">
+                        <h3>Многоэтажные здания</h3>
+                        <p>Возводим жилые комплексы и коммерческую недвижимость. Монолитное, кирпичное строительство по самым современным стандартам.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> Монолит и кирпич</li>
+                            <li><i class="fa-solid fa-check"></i> Строгий контроль сроков</li>
+                            <li><i class="fa-solid fa-check"></i> Опытные инженеры</li>
+                        </ul>
+                        <button class="btn btn-outline">Узнать подробнее</button>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card fade-up delay-2">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1541888086425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Аренда оборудования">
+                    </div>
+                    <div class="service-info">
+                        <h3>Аренда оборудования</h3>
+                        <p>Предоставляем в аренду современную спецтехнику: экскаваторы, краны, бульдозеры с опытными операторами.</p>
+                        <ul class="service-features">
+                            <li><i class="fa-solid fa-check"></i> Большой автопарк</li>
+                            <li><i class="fa-solid fa-check"></i> Гибкие сроки</li>
+                            <li><i class="fa-solid fa-check"></i> Обслуживание техники</li>
+                        </ul>
+                        <button class="btn btn-outline">Каталог техники</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section-title fade-up">Почему выбирают нас</h2>
+            <div class="adv-grid">
+                <div class="adv-card fade-up">
+                    <div class="adv-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Лет успешного опыта на рынке строительства</p>
+                </div>
+                <div class="adv-card fade-up delay-1">
+                    <div class="adv-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3 class="counter" data-target="240">0</h3>
+                    <p>Успешно реализованных масштабных проектов</p>
+                </div>
+                <div class="adv-card fade-up delay-2">
+                    <div class="adv-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="counter" data-target="10">0</h3>
+                    <p>Лет гарантии на все капитальные строения</p>
+                </div>
+                <div class="adv-card fade-up delay-3">
+                    <div class="adv-icon"><i class="fa-solid fa-users-gear"></i></div>
+                    <h3 class="counter" data-target="120">0</h3>
+                    <p>Штатных высококвалифицированных специалистов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <div class="calc-wrapper fade-up">
+                <div class="calc-info">
+                    <h2>Узнайте примерную стоимость</h2>
+                    <p>Воспользуйтесь нашим калькулятором, чтобы рассчитать примерный бюджет на строительство вашего дома. Мы предлагаем осеннюю скидку 10% на все проекты!</p>
+                </div>
+                <div class="calc-form">
+                    <div class="form-group">
+                        <label>Тип строения</label>
+                        <select id="calc-type">
+                            <option value="40000">Каркасный дом</option>
+                            <option value="55000">Дом из газобетона</option>
+                            <option value="65000">Кирпичный дом</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Площадь (м²): <span id="area-val">100</span></label>
+                        <input type="range" id="calc-area" min="50" max="500" value="100" step="10">
+                    </div>
+                    <div class="form-group">
+                        <label>Отделка</label>
+                        <select id="calc-finish">
+                            <option value="1">Черновая</option>
+                            <option value="1.3">Witebox (Предчистовая)</option>
+                            <option value="1.8">Под ключ</option>
+                        </select>
+                    </div>
+                    <div class="calc-result">
+                        <p>Примерная стоимость:</p>
+                        <h3 id="calc-total">4 000 000 ₽</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title fade-up">Наши проекты</h2>
+            <div class="portfolio-filters fade-up delay-1">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="private">Частные дома</button>
+                <button class="filter-btn" data-filter="complex">ЖК</button>
+                <button class="filter-btn" data-filter="commercial">Коммерческие</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-up" data-category="private">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Проект 1">
+                    <div class="portfolio-overlay">
+                        <h3>Коттедж "Лесной"</h3>
+                        <p>Газобетон, 150 м²</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-up" data-category="complex">
+                    <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Проект 2">
+                    <div class="portfolio-overlay">
+                        <h3>ЖК "Современник"</h3>
+                        <p>Монолит, 12 этажей</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-up" data-category="private">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Проект 3">
+                    <div class="portfolio-overlay">
+                        <h3>Вилла "Морская"</h3>
+                        <p>Хай-тек, 250 м²</p>
+                    </div>
+                </div>
+                <div class="portfolio-item fade-up" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Проект 4">
+                    <div class="portfolio-overlay">
+                        <h3>Офисный центр "Альфа"</h3>
+                        <p>Стекло и бетон</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title fade-up">Отзывы клиентов</h2>
+            <div class="reviews-slider fade-up delay-1">
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Алексей" class="reviewer-img">
+                        <div>
+                            <h4>Алексей Смирнов</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Заказывали строительство дома из газобетона. Бригада работала чётко, материалы подвозили вовремя. Дом сдали даже на неделю раньше срока. Очень довольны!"</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Мария" class="reviewer-img">
+                        <div>
+                            <h4>Мария Иванова</h4>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>"Обратились в СтройМастер по рекомендации. Цены полностью соответствовали смете, никаких скрытых платежей. Ремонт 'под ключ' сделали на высшем уровне."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team fade-up">
+        <div class="container">
+            <h2 class="section-title">Наша команда</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Иван">
+                    <h3>Иван Николаев</h3>
+                    <p>Главный архитектор</p>
+                    <span>Опыт: 15 лет</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Анна">
+                    <h3>Анна Петрова</h3>
+                    <p>Инженер-проектировщик</p>
+                    <span>Опыт: 8 лет</span>
+                </div>
+                <div class="team-card">
+                    <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Сергей">
+                    <h3>Сергей Волков</h3>
+                    <p>Прораб участка</p>
+                    <span>Опыт: 12 лет</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contacts" id="contacts">
+        <div class="container contacts-wrap fade-up">
+            <div class="contact-info">
+                <h2>Свяжитесь с нами</h2>
+                <p>Готовы обсудить ваш проект? Оставьте заявку, и наш специалист свяжется с вами в течение 10 минут.</p>
+                <div class="contact-methods">
+                    <div class="method">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Офис</h4>
+                            <p>г. Москва, ул. Строителей, д. 10</p>
+                        </div>
+                    </div>
+                    <div class="method">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (495) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="method">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@stroymaster.ru</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrap">
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Номер телефона" required>
+                    <textarea placeholder="Ваш вопрос или сообщение (необязательно)" rows="4"></textarea>
+                    <button type="submit" class="btn btn-primary">Оставить заявку</button>
+                    <p class="privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fa-solid fa-building"></i>
+                    Строй<span>Мастер</span>
+                </div>
+                <p>Надежный партнер в строительстве жилых и коммерческих объектов с 2010 года.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-vk"></i></a>
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Услуги</h3>
+                <ul>
+                    <li><a href="#">Частные дома</a></li>
+                    <li><a href="#">Многоэтажные здания</a></li>
+                    <li><a href="#">Аренда техники</a></li>
+                    <li><a href="#">Проектирование</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Клиентам</h3>
+                <ul>
+                    <li><a href="#portfolio">Наши проекты</a></li>
+                    <li><a href="#calculator">Цены</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#">Акции</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 СтройМастер. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
